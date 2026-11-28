@@ -1,2 +1,5 @@
-# familyiptv
-FamilyIPTV – free IPTV player for Android TV, Fire TV, phones and tablets (download page)
+# FamilyIPTV
+
+Free IPTV player for Android TV, Google TV, Fire TV, phones and tablets.
+
+**Download & install:** https://momenmaged.github.io/familyiptv
