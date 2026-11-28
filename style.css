@@ -1,11 +1,11 @@
 :root {
-  --bg: #071226;
+  --bg: #0f1b2d;
   --panel: rgba(255, 255, 255, 0.06);
   --line: rgba(255, 255, 255, 0.1);
-  --text: #f4f7fb;
-  --dim: rgba(235, 241, 250, 0.68);
-  --accent: #22c3e6;
-  --grad: linear-gradient(90deg, #2f80ed, #22c3e6);
+  --text: #f1f5fb;
+  --dim: rgba(200, 215, 232, 0.75);
+  --accent: #5ab8f5;
+  --grad: linear-gradient(90deg, #2f7fd6, #5ab8f5);
 }
 
 * { box-sizing: border-box; }
@@ -17,8 +17,8 @@ body {
   color: var(--text);
   font: 17px/1.6 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif;
   background:
-    radial-gradient(900px 600px at 10% -10%, rgba(47, 128, 237, 0.35), transparent 60%),
-    radial-gradient(800px 600px at 110% 20%, rgba(34, 195, 230, 0.2), transparent 60%),
+    radial-gradient(900px 600px at 10% -10%, rgba(47, 127, 214, 0.3), transparent 60%),
+    radial-gradient(800px 600px at 110% 20%, rgba(108, 92, 231, 0.16), transparent 60%),
     var(--bg);
   min-height: 100vh;
 }
@@ -28,7 +28,7 @@ body {
 .top { padding: 18px 0; }
 .brand { display: flex; align-items: center; gap: 12px; font-size: 24px; letter-spacing: 0.3px; }
 .brand span { font-weight: 300; }
-.brand b { font-weight: 800; }
+.brand b { font-weight: 800; color: #5ab8f5; }
 .brand img { border-radius: 12px; }
 
 h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.12; margin: 0 0 16px; }
@@ -50,7 +50,7 @@ h3 { margin: 0 0 8px; font-size: 19px; }
   text-decoration: none;
   color: #fff;
 }
-.btn.primary { background: var(--grad); box-shadow: 0 12px 30px rgba(34, 140, 230, 0.35); }
+.btn.primary { background: var(--grad); color: #ffffff; box-shadow: 0 12px 30px rgba(47, 127, 214, 0.4); }
 .btn.primary:hover, .btn.primary:focus { filter: brightness(1.1); outline: 3px solid #fff; outline-offset: 3px; }
 .meta { color: var(--dim); font-size: 15px; }
 .small { color: var(--dim); font-size: 15px; margin-top: 18px; }
@@ -58,7 +58,7 @@ h3 { margin: 0 0 8px; font-size: 19px; }
 .qr {
   flex: none;
   background: #fff;
-  color: #0b1a36;
+  color: #141414;
   padding: 16px 16px 12px;
   border-radius: 20px;
   text-align: center;

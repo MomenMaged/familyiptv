@@ -1,4 +1,4 @@
-# FamilyIPTV
+# MK IPTV
 
 Free IPTV player for Android TV, Google TV, Fire TV, phones and tablets.
 
