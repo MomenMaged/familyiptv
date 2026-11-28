@@ -1,15 +1,12 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 10100,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.1.0/FamilyIPTV-1.1.0.apk",
+  "versionName": "1.2.0",
+  "versionCode": 10200,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.2.0/FamilyIPTV-1.2.0.apk",
   "notes": [
-    "New name and logo: MK IPTV",
-    "Fresh Ocean colours",
-    "Netflix-style player",
-    "Continue Watching with Clear history",
-    "Fits every phone and tablet",
-    "Live TV: first Up/Down shows info",
-    "Smoother on TVs",
+    "New phone design: portrait and landscape",
+    "Aspect ratio: fit, fill, stretch, 16:9, 4:3",
+    "Double-tap to skip 10 seconds",
+    "Smoother double-tap skipping",
     "Bug fixes"
   ]
 }
