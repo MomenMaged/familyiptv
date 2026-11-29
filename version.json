@@ -1,8 +1,8 @@
 {
-  "versionName": "1.5.1",
-  "versionCode": 10501,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.5.1/FamilyIPTV-1.5.1.apk",
+  "versionName": "1.5.2",
+  "versionCode": 10502,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.5.2/FamilyIPTV-1.5.2.apk",
   "notes": [
-    "Windows: Dolby and DTS sound now play, in sync with the picture"
+    "Download page: Samsung TV package and install guide"
   ]
 }

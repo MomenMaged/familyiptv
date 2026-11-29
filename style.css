@@ -52,6 +52,10 @@ h3 { margin: 0 0 8px; font-size: 19px; }
 }
 .btn.primary { background: var(--grad); color: #ffffff; box-shadow: 0 12px 30px rgba(47, 127, 214, 0.4); }
 .btn.primary:hover, .btn.primary:focus { filter: brightness(1.1); outline: 3px solid #fff; outline-offset: 3px; }
+/* Samsung: leads to the install steps (needs a PC), so it is a quieter button. */
+.btn.secondary { background: transparent; color: var(--text, #f1f5fb); border: 2px solid rgba(90, 184, 245, 0.55); }
+.btn.secondary:hover, .btn.secondary:focus { border-color: #5ab8f5; outline: none; }
+.install ol a { color: #5ab8f5; }
 .meta { color: var(--dim); font-size: 15px; }
 .small { color: var(--dim); font-size: 15px; margin-top: 18px; }
 
