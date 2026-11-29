@@ -1,9 +1,8 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 10500,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.5.0/FamilyIPTV-1.5.0.apk",
+  "versionName": "1.5.1",
+  "versionCode": 10501,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.5.1/FamilyIPTV-1.5.1.apk",
   "notes": [
-    "New native video player on Android: Dolby and DTS sound now play",
-    "Subtitles inside movie files now show"
+    "Windows: Dolby and DTS sound now play, in sync with the picture"
   ]
 }
