@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.0",
-  "versionCode": 10400,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.4.0/FamilyIPTV-1.4.0.apk",
+  "versionName": "1.5.0",
+  "versionCode": 10500,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.5.0/FamilyIPTV-1.5.0.apk",
   "notes": [
-    "New: MK IPTV for Windows PCs and laptops",
-    "Mouse and keyboard support"
+    "New native video player on Android: Dolby and DTS sound now play",
+    "Subtitles inside movie files now show"
   ]
 }
