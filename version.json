@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 10200,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.2.0/FamilyIPTV-1.2.0.apk",
+  "versionName": "1.3.0",
+  "versionCode": 10300,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.3.0/FamilyIPTV-1.3.0.apk",
   "notes": [
-    "New phone design: portrait and landscape",
-    "Aspect ratio: fit, fill, stretch, 16:9, 4:3",
-    "Double-tap to skip 10 seconds",
-    "Smoother double-tap skipping",
+    "Scene preview while seeking",
+    "New category list",
+    "Full-screen video now covers the camera area",
     "Bug fixes"
   ]
 }
