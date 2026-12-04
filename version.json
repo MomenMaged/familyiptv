@@ -1,9 +1,9 @@
 {
-  "versionName": "1.6.1",
-  "versionCode": 10601,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.6.1/FamilyIPTV-1.6.1.apk",
+  "versionName": "1.6.2",
+  "versionCode": 10602,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.6.2/FamilyIPTV-1.6.2.apk",
   "notes": [
-    "New full app icon on Samsung TV and Android",
-    "Updated screenshots on the download page"
+    "Faster, smoother lists on TVs: holding a button no longer lags",
+    "Faster category switching in Live TV, Movies and Series"
   ]
 }
