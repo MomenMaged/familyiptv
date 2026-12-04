@@ -1,8 +1,15 @@
 {
-  "versionName": "1.5.2",
-  "versionCode": 10502,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.5.2/FamilyIPTV-1.5.2.apk",
+  "versionName": "1.6.0",
+  "versionCode": 10600,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.6.0/FamilyIPTV-1.6.0.apk",
   "notes": [
-    "Download page: Samsung TV package and install guide"
+    "Live: Last channel and Go live buttons in the info bar",
+    "Live: Continue watching for the last 10 channels, with Clear history",
+    "Live: internet and server status in the info bar",
+    "Live: CH+ / CH- change channel, up and down reach the buttons",
+    "Movies and series: elapsed time on the seek bar",
+    "Audio & subtitles: Close button",
+    "Automatic reconnect after stalls and connection errors",
+    "Smoother lists and grids on TVs"
   ]
 }
