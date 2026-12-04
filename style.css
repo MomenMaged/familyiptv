@@ -71,7 +71,7 @@ h3 { margin: 0 0 8px; font-size: 19px; }
 .qr svg { width: 188px; height: 188px; display: block; }
 .qr-label { font-size: 13px; line-height: 1.4; margin-top: 6px; }
 
-.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-bottom: 40px; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-bottom: 40px; }
 .shots figure { margin: 0; }
 .shots img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
 .shots figcaption { color: var(--dim); font-size: 14px; margin-top: 6px; text-align: center; }
