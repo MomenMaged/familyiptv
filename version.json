@@ -1,9 +1,13 @@
 {
-  "versionName": "1.6.2",
-  "versionCode": 10602,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.6.2/FamilyIPTV-1.6.2.apk",
+  "versionName": "1.7.0",
+  "versionCode": 10700,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.7.0/FamilyIPTV-1.7.0.apk",
   "notes": [
-    "Faster, smoother lists on TVs: holding a button no longer lags",
-    "Faster category switching in Live TV, Movies and Series"
+    "Live TV keeps playing through short internet drops",
+    "Clear messages when the internet or the server is down, and channels continue by themselves when it's back",
+    "Slow connection message when your internet can't keep up with a channel",
+    "New setting: Live buffer (Fast start, Balanced, Max stability)",
+    "Channels with several qualities start in the best one",
+    "The info bar shows the stream's real quality"
   ]
 }
