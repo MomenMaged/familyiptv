@@ -1,11 +1,12 @@
 {
-  "versionName": "1.8.0",
-  "versionCode": 10800,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.8.0/FamilyIPTV-1.8.0.apk",
+  "versionName": "1.9.0",
+  "versionCode": 10900,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.9.0/FamilyIPTV-1.9.0.apk",
   "notes": [
-    "Surprise Me: spin for a random movie or series when you can't decide",
-    "Series episodes now show in a 4-column grid that scrolls down",
-    "Samsung TVs: your Continue watching, favourite channels and new movies appear on the TV's home bar",
-    "Live TV: when the provider's server is slow the picture waits and continues where it stopped, and a stream the server ends reconnects by itself"
+    "New live TV player: smoother, and a stopped channel comes back by itself",
+    "No more reconnecting and server messages",
+    "One automatic buffering mode, nothing to set",
+    "Retry button on phones when a video can't start",
+    "Small design improvements"
   ]
 }
