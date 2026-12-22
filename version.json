@@ -1,12 +1,12 @@
 {
-  "versionName": "1.9.0",
-  "versionCode": 10900,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.9.0/FamilyIPTV-1.9.0.apk",
+  "versionName": "1.10.0",
+  "versionCode": 11000,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.10.0/FamilyIPTV-1.10.0.apk",
   "notes": [
-    "New live TV player: smoother, and a stopped channel comes back by itself",
-    "No more reconnecting and server messages",
-    "One automatic buffering mode, nothing to set",
-    "Retry button on phones when a video can't start",
-    "Small design improvements"
+    "New modern design for TV and phone",
+    "Sort movies and series by newest, rating or A to Z",
+    "Continue watching shows the time left",
+    "More like this on movie pages",
+    "Faster Home screen on TVs"
   ]
 }
