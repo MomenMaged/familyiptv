@@ -1,12 +1,11 @@
 {
-  "versionName": "1.10.0",
-  "versionCode": 11000,
-  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.10.0/FamilyIPTV-1.10.0.apk",
+  "versionName": "1.11.0",
+  "versionCode": 11100,
+  "apkUrl": "https://github.com/MomenMaged/familyiptv/releases/download/v1.11.0/FamilyIPTV-1.11.0.apk",
   "notes": [
-    "New modern design for TV and phone",
-    "Sort movies and series by newest, rating or A to Z",
-    "Continue watching shows the time left",
-    "More like this on movie pages",
-    "Faster Home screen on TVs"
+    "Android phones: the video keeps playing in a small floating window when you leave the app",
+    "Change channel, pause or skip 10 seconds from the floating window",
+    "The app opens much faster",
+    "Smoother scrolling in Live TV, Movies and Series on phones"
   ]
 }
